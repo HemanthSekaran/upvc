@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Collection | Lumina Frames</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <style>
+        .page-header {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 8rem 0 4rem;
+            text-align: center;
+            border-bottom: 3px solid var(--accent);
+        }
+
+        .page-header h1 {
+            font-family: var(--font-heading);
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .product-detail-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+            padding: 4rem 0;
+        }
+
+        .product-detail-card {
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-detail-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .product-detail-image {
+            height: 300px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .product-detail-content {
+            padding: 2rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-detail-content h3 {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .specs-list {
+            margin: 1.5rem 0;
+            padding-left: 1.2rem;
+        }
+
+        .specs-list li {
+            list-style: disc;
+            margin-bottom: 0.5rem;
+            color: var(--gray-dark);
+            font-size: 0.95rem;
+        }
+
+        .price-estimate {
+            font-weight: 600;
+            color: var(--accent);
+            margin-top: auto;
+            padding-top: 1rem;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Lumina<span class="accent">.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="collection.html" class="active">Collection</a></li>
+                <li><a href="designs.html">Designs</a></li>
+                <li><a href="contact.html" class="btn-primary">Get Quote</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Our Collection</h1>
+            <p>Explore our premium range of UPVC windows and doors, engineered for excellence.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <section class="section">
+        <div class="container">
+            <div class="product-detail-grid">
+
+                <!-- Item 1 -->
+                <div class="product-detail-card">
+                    <div class="product-detail-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f?q=80&w=2070&auto=format&fit=crop');">
+                    </div>
+                    <div class="product-detail-content">
+                        <h3>Casement Windows</h3>
+                        <p>Our signature casement windows offer maximum ventilation and a clear view. Perfect for living
+                            rooms and bedrooms.</p>
+                        <ul class="specs-list">
+                            <li>Multi-point locking system for security</li>
+                            <li>Double weather-sealed for insulation</li>
+                            <li>Opens full 90 degrees</li>
+                        </ul>
+                        <div class="price-estimate">
+                            <span>Starting from $450</span>
+                            <a href="index.html#contact" class="text-gold">Enquire →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="product-detail-card">
+                    <div class="product-detail-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop');">
+                    </div>
+                    <div class="product-detail-content">
+                        <h3>Sliding Doors</h3>
+                        <p>Create a seamless transition between indoor and outdoor spaces with our smooth-gliding patio
+                            doors.</p>
+                        <ul class="specs-list">
+                            <li>Heavy-duty rollers for effortless operation</li>
+                            <li>Toughened safety glass included</li>
+                            <li>Available in 2, 3, or 4 track systems</li>
+                        </ul>
+                        <div class="price-estimate">
+                            <span>Starting from $1,200</span>
+                            <a href="index.html#contact" class="text-gold">Enquire →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="product-detail-card">
+                    <div class="product-detail-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2070&auto=format&fit=crop');">
+                    </div>
+                    <div class="product-detail-content">
+                        <h3>Tilt & Turn Windows</h3>
+                        <p>The versatile choice. Tilt to vent, or turn to open fully for easy cleaning.</p>
+                        <ul class="specs-list">
+                            <li>Dual-action operating handle</li>
+                            <li>Excellent sound insulation</li>
+                            <li>Child-safe ventilation mode</li>
+                        </ul>
+                        <div class="price-estimate">
+                            <span>Starting from $580</span>
+                            <a href="index.html#contact" class="text-gold">Enquire →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 (New) -->
+                <div class="product-detail-card">
+                    <div class="product-detail-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1540518614846-7eded433c457?q=80&w=2070&auto=format&fit=crop');">
+                    </div>
+                    <div class="product-detail-content">
+                        <h3>Bay & Bow Windows</h3>
+                        <p>Add space and light to any room with our projecting window designs.</p>
+                        <ul class="specs-list">
+                            <li>Custom angles available</li>
+                            <li>Reinforced structural mullions</li>
+                            <li>Adds internal shelf space</li>
+                        </ul>
+                        <div class="price-estimate">
+                            <span>Starting from $900</span>
+                            <a href="index.html#contact" class="text-gold">Enquire →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 (New) -->
+                <div class="product-detail-card">
+                    <div class="product-detail-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1584622050111-993a426fbf0a?q=80&w=2070&auto=format&fit=crop');">
+                    </div>
+                    <div class="product-detail-content">
+                        <h3>French Doors</h3>
+                        <p>Classic double doors that bring elegance and wide access to your garden or balcony.</p>
+                        <ul class="specs-list">
+                            <li>Traditional aesthetic</li>
+                            <li>Energy-efficient glazing</li>
+                            <li>Low threshold options available</li>
+                        </ul>
+                        <div class="price-estimate">
+                            <span>Starting from $1,500</span>
+                            <a href="index.html#contact" class="text-gold">Enquire →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6 (New) -->
+                <div class="product-detail-card">
+                    <div class="product-detail-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1595846519845-68e298c2edd8?q=80&w=2070&auto=format&fit=crop');">
+                    </div>
+                    <div class="product-detail-content">
+                        <h3>Skylights</h3>
+                        <p>Flood your home with natural light from above with our fixed and opening skylights.</p>
+                        <ul class="specs-list">
+                            <li>Rain sensors available</li>
+                            <li>Self-cleaning glass coating</li>
+                            <li>Integrated blinds optional</li>
+                        </ul>
+                        <div class="price-estimate">
+                            <span>Starting from $650</span>
+                            <a href="index.html#contact" class="text-gold">Enquire →</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="index.html#contact" class="btn-primary" style="padding: 1rem 3rem;">Request a Consultation</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2>Lumina.</h2>
+                <p>Elevating spaces with superior UPVC solutions.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="collection.html">Collection</a>
+                <a href="index.html#designs">Designs</a>
+                <a href="index.html#about">About</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>hello@luminaframes.com</p>
+                <p>+1 (555) 123-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Lumina Frames. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

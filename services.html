@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Lumina Frames</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <style>
+        .page-header {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 8rem 0 4rem;
+            text-align: center;
+            border-bottom: 3px solid var(--accent);
+        }
+
+        .page-header h1 {
+            font-family: var(--font-heading);
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            text-align: center;
+            border: 1px solid transparent;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--accent);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+
+        .service-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .service-card p {
+            color: var(--gray-dark);
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Lumina<span class="accent">.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="collection.html">Collection</a></li>
+                <li><a href="designs.html">Designs</a></li>
+                <li><a href="contact.html" class="btn-primary">Get Quote</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Our Services</h1>
+            <p>Comprehensive UPVC solutions from consultation to installation.</p>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="section">
+        <div class="container">
+            <div class="service-grid">
+                <!-- Installation -->
+                <div class="service-card">
+                    <span class="service-icon">🏗️</span>
+                    <h3>Expert Installation</h3>
+                    <p>Our certified team ensures precision installation for maximum performance and longevity. We
+                        handle everything from removal of old frames to final sealing.</p>
+                </div>
+
+                <!-- Customization -->
+                <div class="service-card">
+                    <span class="service-icon">📏</span>
+                    <h3>Custom Design Consultation</h3>
+                    <p>Every home is unique. We offer on-site consultations to measure and design windows/doors that
+                        perfectly match your architectural style.</p>
+                </div>
+
+                <!-- Maintenance -->
+                <div class="service-card">
+                    <span class="service-icon">🔧</span>
+                    <h3>Maintenance & Repair</h3>
+                    <p>Keep your UPVC systems in top condition. We provide annual maintenance checks, seal replacements,
+                        and hardware adjustments.</p>
+                </div>
+                <!-- Soundproofing -->
+                <div class="service-card">
+                    <span class="service-icon">🎧</span>
+                    <h3>Soundproofing Upgrade</h3>
+                    <p>Upgrade existing installations with high-performance acoustic glazing to significantly reduce
+                        outside noise.</p>
+                </div>
+                <!-- Energy Audit -->
+                <div class="service-card">
+                    <span class="service-icon">🌱</span>
+                    <h3>Energy Efficiency Audit</h3>
+                    <p>We analyze your home's thermal performance and recommend UPVC solutions to lower your energy
+                        bills.</p>
+                </div>
+                <!-- Glass Replacement -->
+                <div class="service-card">
+                    <span class="service-icon">🖼️</span>
+                    <h3>Glass Replacement</h3>
+                    <p>Broken or fogged glass? We replace specialized glazing units without needing to change the entire
+                        frame.</p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="contact.html" class="btn-primary" style="padding: 1rem 3rem;">Book a Service</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2>Lumina.</h2>
+                <p>Elevating spaces with superior UPVC solutions.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="collection.html">Collection</a>
+                <a href="services.html">Services</a>
+                <a href="designs.html">Designs</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>hello@luminaframes.com</p>
+                <p>+1 (555) 123-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Lumina Frames. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
